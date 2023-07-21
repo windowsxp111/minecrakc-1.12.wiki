@@ -1,7 +1,5 @@
 <!-- download markdown preview or look at this on github -->
 
-# Pygame basics
-
 more info at https://www.pygame.org/docs/
 ## table of contents
 1. [making a window](#making-a-window)
